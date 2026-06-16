@@ -1,0 +1,66 @@
+@layer components {
+  .dashboard-shell {
+    @apply mx-auto flex min-h-screen flex-col bg-background;
+    min-width: 80rem;
+  }
+
+  .dashboard-header {
+    @apply flex items-start justify-between px-dashboard-x pt-dashboard-header-top;
+  }
+
+  .app-logo {
+    @apply font-logo text-4xl font-semibold leading-none text-foreground;
+  }
+
+  .user-profile {
+    @apply flex items-center gap-3;
+  }
+
+  .user-profile-text {
+    @apply text-right text-sm font-light leading-snug text-foreground;
+  }
+
+  .user-profile-name {
+    @apply block;
+  }
+
+  .user-profile-role {
+    @apply block italic;
+  }
+
+  .user-profile-avatar {
+    @apply size-user-avatar shrink-0 text-foreground;
+  }
+
+  .organizer-dashboard {
+    @apply flex flex-1 flex-col px-dashboard-x pb-8 pt-dashboard-title-top;
+  }
+
+  .organizer-body {
+    @apply mt-dashboard-section-gap flex flex-1 gap-dashboard-body-gap;
+  }
+
+  .dashboard-sidebar {
+    @apply w-dashboard-sidebar shrink-0;
+  }
+
+  .dashboard-main-content {
+    @apply min-h-dashboard-main flex-1 rounded-lg border border-border;
+  }
+
+  .page-title {
+    @apply text-2xl font-light leading-normal text-foreground;
+  }
+
+  .courses-section {
+    @apply flex flex-col gap-2;
+  }
+
+  .section-label {
+    @apply text-sm font-medium leading-normal text-foreground;
+  }
+
+  .course-selector-trigger {
+    @apply h-10 w-full justify-between rounded-lg border border-input bg-transparent px-2 text-sm font-light shadow-none;
+  }
+}
